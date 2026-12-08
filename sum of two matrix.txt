@@ -1,0 +1,23 @@
+// sum of two matrix
+
+#include <stdio.h>
+
+int main()
+{
+    int a[100], n, sum = 0, i;
+
+    printf("Enter size: ");
+    scanf("%d", &n);
+
+    printf("Enter elements:\n");
+
+    for(i = 0; i < n; i++)
+    {
+        scanf("%d", &a[i]);
+        sum = sum + a[i];
+    }
+
+    printf("Sum = %d", sum);
+
+    return 0;
+}
